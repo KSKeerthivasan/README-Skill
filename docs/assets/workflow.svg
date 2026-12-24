@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 270" width="1040" height="270" font-family="'IBM Plex Sans', 'Segoe UI', system-ui, sans-serif">
+  <defs>
+    <marker id="arr-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FAFAFA"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#22C55E"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1040" height="270" rx="14" fill="#09090B"/>
+  <rect x="0.5" y="0.5" width="1039" height="269" rx="13.5" fill="none" stroke="#232326"/>
+
+  <!-- Header -->
+  <text x="520" y="38" text-anchor="middle" fill="#FAFAFA" font-size="18" font-weight="700" letter-spacing="-0.2">README Toolkit — On-Demand Workflow</text>
+  <text x="520" y="57" text-anchor="middle" fill="#71717A" font-size="11.5">Zero token overhead on coding tasks · loads only when documenting a repo</text>
+
+  <!-- Step 1 -->
+  <rect x="34" y="88" width="176" height="132" rx="10" fill="#111113" stroke="#3F3F46"/>
+  <text x="122" y="116" text-anchor="middle" fill="#71717A" font-size="10" font-weight="600" letter-spacing="0.8">01 · TRIGGER</text>
+  <text x="122" y="142" text-anchor="middle" fill="#FAFAFA" font-size="13.5" font-weight="700">User Prompt</text>
+  <text x="122" y="164" text-anchor="middle" fill="#A1A1AA" font-size="11">"Write README"</text>
+  <text x="122" y="182" text-anchor="middle" fill="#A1A1AA" font-size="11">"Upgrade diagrams"</text>
+  <text x="122" y="200" text-anchor="middle" fill="#A1A1AA" font-size="11">"Frame screenshots"</text>
+
+  <!-- Step 2 -->
+  <rect x="244" y="88" width="184" height="132" rx="10" fill="#18181B" stroke="#FAFAFA" stroke-width="1.5"/>
+  <text x="336" y="116" text-anchor="middle" fill="#A1A1AA" font-size="10" font-weight="600" letter-spacing="0.8">02 · LOAD SKILL</text>
+  <text x="336" y="142" text-anchor="middle" fill="#FAFAFA" font-size="13.5" font-weight="700">readme-toolkit</text>
+  <text x="336" y="164" text-anchor="middle" fill="#D4D4D8" font-size="11">Monochrome Badges</text>
+  <text x="336" y="182" text-anchor="middle" fill="#D4D4D8" font-size="11">D2 / SVG / Diagrams</text>
+  <text x="336" y="200" text-anchor="middle" fill="#D4D4D8" font-size="11">Pillow / Shotcandy</text>
+
+  <!-- Step 3 -->
+  <rect x="462" y="88" width="184" height="132" rx="10" fill="#111113" stroke="#3F3F46"/>
+  <text x="554" y="116" text-anchor="middle" fill="#71717A" font-size="10" font-weight="600" letter-spacing="0.8">03 · STRUCTURE</text>
+  <text x="554" y="142" text-anchor="middle" fill="#FAFAFA" font-size="13.5" font-weight="700">readme-writer</text>
+  <text x="554" y="164" text-anchor="middle" fill="#A1A1AA" font-size="11">One-line pitch first</text>
+  <text x="554" y="182" text-anchor="middle" fill="#A1A1AA" font-size="11">Working quickstart</text>
+  <text x="554" y="200" text-anchor="middle" fill="#A1A1AA" font-size="11">API · Tests · License</text>
+
+  <!-- Step 4 -->
+  <rect x="680" y="88" width="160" height="132" rx="10" fill="#111113" stroke="#3F3F46"/>
+  <text x="760" y="116" text-anchor="middle" fill="#71717A" font-size="10" font-weight="600" letter-spacing="0.8">04 · POLISH</text>
+  <text x="760" y="142" text-anchor="middle" fill="#FAFAFA" font-size="13.5" font-weight="700">Humanize</text>
+  <text x="760" y="164" text-anchor="middle" fill="#A1A1AA" font-size="11">Strip AI filler</text>
+  <text x="760" y="182" text-anchor="middle" fill="#A1A1AA" font-size="11">Real metrics</text>
+  <text x="760" y="200" text-anchor="middle" fill="#A1A1AA" font-size="11">Honest limits</text>
+
+  <!-- Step 5 -->
+  <rect x="874" y="88" width="132" height="132" rx="10" fill="#18181B" stroke="#22C55E" stroke-width="1.5"/>
+  <text x="940" y="116" text-anchor="middle" fill="#4ADE80" font-size="10" font-weight="600" letter-spacing="0.8">05 · SHIP</text>
+  <text x="940" y="142" text-anchor="middle" fill="#FAFAFA" font-size="13.5" font-weight="700">GitHub Repo</text>
+  <text x="940" y="165" text-anchor="middle" fill="#4ADE80" font-size="11" font-family="'IBM Plex Mono', monospace">README.md</text>
+  <text x="940" y="184" text-anchor="middle" fill="#A1A1AA" font-size="11" font-family="'IBM Plex Mono', monospace">docs/assets/</text>
+  <text x="940" y="202" text-anchor="middle" fill="#71717A" font-size="10" font-family="'IBM Plex Mono', monospace">DESIGN_AND_TOOLS</text>
+
+  <!-- Arrows -->
+  <line x1="210" y1="154" x2="240" y2="154" stroke="#FAFAFA" stroke-width="1.6" marker-end="url(#arr-w)"/>
+  <line x1="428" y1="154" x2="458" y2="154" stroke="#FAFAFA" stroke-width="1.6" marker-end="url(#arr-w)"/>
+  <line x1="646" y1="154" x2="676" y2="154" stroke="#FAFAFA" stroke-width="1.6" marker-end="url(#arr-w)"/>
+  <line x1="840" y1="154" x2="870" y2="154" stroke="#22C55E" stroke-width="1.6" marker-end="url(#arr-g)"/>
+
+  <!-- Footer tag -->
+  <text x="520" y="248" text-anchor="middle" fill="#52525B" font-size="10.5" font-family="'IBM Plex Mono', monospace">~/.gemini/config/skills/readme-toolkit/SKILL.md</text>
+</svg>
