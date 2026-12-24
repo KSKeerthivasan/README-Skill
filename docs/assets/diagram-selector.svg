@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 410" width="1040" height="410" font-family="'IBM Plex Sans', 'Segoe UI', system-ui, sans-serif">
+  <!-- GitHub-native dark slate canvas (#0D1117), subtle steel accent (#58A6FF) — intentionally NOT the old black box-row template -->
+  <rect width="1040" height="410" rx="12" fill="#0D1117"/>
+  <rect x="0.5" y="0.5" width="1039" height="409" rx="11.5" fill="none" stroke="#30363D"/>
+
+  <!-- Top Editorial Header -->
+  <text x="36" y="42" fill="#E6EDF3" font-size="18" font-weight="700" letter-spacing="-0.2">Anti-Repeat Diagram Matrix</text>
+  <text x="36" y="62" fill="#8B949E" font-size="12">Pick the visual format that matches the concept — never reuse one box-row template for every README.</text>
+  <line x1="36" y1="80" x2="1004" y2="80" stroke="#21262D" stroke-width="1"/>
+
+  <!-- Column Headers -->
+  <text x="52" y="106" fill="#8B949E" font-size="10.5" font-weight="600" letter-spacing="0.8">WHAT YOU ARE EXPLAINING</text>
+  <text x="360" y="106" fill="#8B949E" font-size="10.5" font-weight="600" letter-spacing="0.8">VISUAL FORMAT</text>
+  <text x="640" y="106" fill="#8B949E" font-size="10.5" font-weight="600" letter-spacing="0.8">BEST TOOL / REPO</text>
+  <line x1="36" y1="118" x2="1004" y2="118" stroke="#21262D" stroke-width="1"/>
+
+  <!-- Row 1 -->
+  <g>
+    <text x="52" y="150" fill="#E6EDF3" font-size="13" font-weight="600">System &amp; Service Boundaries</text>
+    <text x="360" y="150" fill="#79C0FF" font-size="12" font-family="'IBM Plex Mono', monospace">C4 / Layered Zones</text>
+    <text x="640" y="150" fill="#C9D1D9" font-size="12">likec4 · structurizr/dsl · d2 · diagrams</text>
+    <line x1="36" y1="166" x2="1004" y2="166" stroke="#161B22" stroke-width="1"/>
+  </g>
+
+  <!-- Row 2 -->
+  <g>
+    <text x="52" y="198" fill="#E6EDF3" font-size="13" font-weight="600">Request / Auth / Async Flows</text>
+    <text x="360" y="198" fill="#79C0FF" font-size="12" font-family="'IBM Plex Mono', monospace">Sequence Lifelines</text>
+    <text x="640" y="198" fill="#C9D1D9" font-size="12">mermaid sequenceDiagram · d2 · kroki</text>
+    <line x1="36" y1="214" x2="1004" y2="214" stroke="#161B22" stroke-width="1"/>
+  </g>
+
+  <!-- Row 3 -->
+  <g>
+    <text x="52" y="246" fill="#E6EDF3" font-size="13" font-weight="600">Database &amp; Data Models</text>
+    <text x="360" y="246" fill="#79C0FF" font-size="12" font-family="'IBM Plex Mono', monospace">ER Schema (PK / FK)</text>
+    <text x="640" y="246" fill="#C9D1D9" font-size="12">dbml/dbml · mermaid erDiagram</text>
+    <line x1="36" y1="262" x2="1004" y2="262" stroke="#161B22" stroke-width="1"/>
+  </g>
+
+  <!-- Row 4 -->
+  <g>
+    <text x="52" y="294" fill="#E6EDF3" font-size="13" font-weight="600">Job / Order / Session Lifecycles</text>
+    <text x="360" y="294" fill="#79C0FF" font-size="12" font-family="'IBM Plex Mono', monospace">State Machine</text>
+    <text x="640" y="294" fill="#C9D1D9" font-size="12">mermaid stateDiagram-v2 · plantuml</text>
+    <line x1="36" y1="310" x2="1004" y2="310" stroke="#161B22" stroke-width="1"/>
+  </g>
+
+  <!-- Row 5 -->
+  <g>
+    <text x="52" y="342" fill="#E6EDF3" font-size="13" font-weight="600">CLI &amp; Live Developer Demos</text>
+    <text x="360" y="342" fill="#79C0FF" font-size="12" font-family="'IBM Plex Mono', monospace">Scripted GIF / Cast</text>
+    <text x="640" y="342" fill="#C9D1D9" font-size="12">charmbracelet/vhs · asciinema</text>
+    <line x1="36" y1="358" x2="1004" y2="358" stroke="#161B22" stroke-width="1"/>
+  </g>
+
+  <!-- Footer Note -->
+  <text x="36" y="388" fill="#6E7681" font-size="11" font-family="'IBM Plex Mono', monospace">Rule: pair dark &amp; light SVGs with #gh-dark-mode-only / #gh-light-mode-only · 1 accent hue per repo</text>
+</svg>
