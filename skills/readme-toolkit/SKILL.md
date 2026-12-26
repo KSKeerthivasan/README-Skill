@@ -3,7 +3,7 @@ name: readme-toolkit
 description: Enterprise-grade README architecture, anti-repeat diagram taxonomy, and curated GitHub tool catalog (badges, D2, LikeC4, Kroki, DBML, VHS terminal GIFs, Asciinema, Diagrams, Structurizr, Excalidraw, screenshot framers). Load whenever writing, redesigning, or auditing a project README, choosing non-generic diagrams, or adding visual demos.
 ---
 
-# README Toolkit (v2.0 — Enterprise & Anti-Repeat)
+# README Toolkit (v2.1 — Enterprise, Anti-Repeat & Signature Identity)
 
 A global, progressive-disclosure system for writing **industry-grade, visually distinct GitHub `README.md` files** — grounded in top open-source documentation standards (`standard-readme`, `Best-README-Template`, `awesome-readme`).
 
@@ -101,6 +101,26 @@ Target **≤ 400–500 lines** in root `README.md`. Offload deep API specs, ADRs
 | **KromaStudio** | https://kromastudio.in | Client-side browser mockup + code snippet cards |
 | **Ray.so / Carbon** | https://ray.so · https://carbon.now.sh | Dark editorial `curl` / API / Python snippet cards |
 | **Webpage Screenshot Action** | GitHub Marketplace | Auto-capturing fresh UI screenshots in CI on release |
+
+### Creative Widgets & Signature Profile Elements
+| Repo / Tool | URL | Use For |
+| :--- | :--- | :--- |
+| **`devHugoYannt` Custom Radar** | https://github.com/devHugoYannt | Inspiration for self-designed SVG language radar charts (square-root scaled) + moody hero banner + glowing signature kanji sign-off (`愛`) |
+| **`kyechan99/capsule-render`** | https://github.com/kyechan99/capsule-render | Dynamic SVG header/footer banners (waves, gradients, custom fonts, animations) |
+| **`DenverCoder1/readme-typing-svg`** | https://github.com/DenverCoder1/readme-typing-svg | Animated typing intro lines (roles, taglines, stack) |
+| **`Platane/snk`** | https://github.com/Platane/snk | GitHub Actions contribution graph snake animation (light/dark SVGs) |
+| **`anuraghazra/github-readme-stats`** | https://github.com/anuraghazra/github-readme-stats | Live GitHub metrics, top languages & streak cards |
+| **ASCII / Calligraphic Word Art** | `gitascii.com` / custom SVG | Retro terminal ASCII banners or single-word signature artwork |
+
+---
+
+## 3.5. Personalization & Signature Touch (Proactively Ask the User)
+
+Never make a profile README or personal showcase feel like a sterile template. **Before building**, proactively suggest 1–2 creative signature touches and ask the user:
+- **Signature word / symbol:** *"Would you like a meaningful visual sign-off at the bottom (or hero)—for example, one impactful word or character in your preferred language/script (Chinese, Japanese, Tamil, English, etc.) reflecting nature, craft, or a personal trait?"*
+- **Visual mood & banner:** Custom atmospheric banner (e.g., moody monochrome landscape, editorial oversized type, architectural linework, or custom monogram).
+- **Custom data visual:** Instead of default stats cards only, offer a bespoke auto-updated SVG visual (e.g., square-root scaled language radar chart with timestamp footer via GitHub Actions).
+- **Color discipline:** Tie the hero banner, chart strokes, flat contact badges, and bottom signature artwork together with **one intentional accent hue**.
 
 ---
 
